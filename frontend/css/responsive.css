@@ -1,0 +1,124 @@
+git 
+
+/* Tablets and smaller laptops */
+@media (max-width: 900px) {
+
+    .hero {
+        grid-template-columns: 1fr 0.9fr;
+        gap: 25px;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .feature-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+/* Mobile screens */
+@media (max-width: 650px) {
+
+    .navbar {
+        min-height: 68px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 68px;
+        left: 0;
+        width: 100%;
+        padding: 22px 5%;
+        background: var(--card);
+        border-bottom: 1px solid var(--border);
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+
+    .nav-actions {
+        display: none;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 75px;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .hero h1 {
+        font-size: 2.8rem;
+        letter-spacing: -1.8px;
+    }
+
+    .hero-description {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .hero-buttons {
+        justify-content: center;
+    }
+
+    .hero-note {
+        font-size: 0.72rem;
+    }
+
+    .hero-visual {
+        min-height: 400px;
+    }
+
+    .quiz-card {
+        padding: 22px;
+    }
+
+    .features-section {
+        padding: 75px 0;
+    }
+
+    .feature-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-section {
+        padding-top: 75px;
+        padding-bottom: 75px;
+    }
+
+    .footer-content {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+
+/* Very small mobile screens */
+@media (max-width: 380px) {
+
+    .hero h1 {
+        font-size: 2.35rem;
+    }
+
+    .announcement {
+        font-size: 0.58rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .hero-buttons a {
+        width: 100%;
+    }
+}
